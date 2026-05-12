@@ -9,7 +9,7 @@
 ## Part 1: Problem Analysis
 
 - **Why a single shortest-path run from S is not enough:**
-  - We have to visit all the relic rooms before getting to T from S so the shortest path is not enough. We also have to figure out what order to visit those rooms in because each path will use different amounts of fuel."
+  - We have to visit all the relic rooms before getting to T from S so the shortest path is not enough. We also have to figure out what order to visit those rooms in because each path will use different amounts of fuel.
 
 - **What decision remains after all inter-location costs are known:**
   - After costs are known, the main decision is the order of the relic rooms.
